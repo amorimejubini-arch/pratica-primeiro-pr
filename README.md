@@ -4,7 +4,7 @@ Este repositório foi criado para praticar o fluxo completo de um Pull Request n
 
 ## Sobre
 
-Esse projeto serve apenas como um ambiente de teste. Ele não contem nenhum código de produção, apenas arquivos de exemplo.
+Esse projeto serve apenas como um ambiente de teste. Ele não contém nenhum código de produção, apenas arquivos de exemplo.
 
 ## Como contribuir
 
